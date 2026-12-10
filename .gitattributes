@@ -1,0 +1,6 @@
+IsLaw/Generated/** linguist-generated=true
+results/*.json linguist-generated=true -diff
+results/*.csv linguist-generated=true -diff
+results/*.jsonl linguist-generated=true -diff
+site/index.html linguist-generated=true -diff
+site/data/*.json linguist-generated=true -diff

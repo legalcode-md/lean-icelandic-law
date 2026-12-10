@@ -1,0 +1,1219 @@
+{
+ "utgafa": {
+  "releaseId": "IS-Lagasafn-158a-2026-10-01",
+  "editionTag": "158a",
+  "cutoffDate": "2026-10-01",
+  "lagasafnActs": 1724,
+  "lagasafnLive": 953,
+  "lagasafnRepealed": 771,
+  "activeRegsIncluded": 292
+ },
+ "log": {
+  "namespace": "IsLaw.Generated.Statutes",
+  "buildLog": {
+   "file": "results/build-log.txt",
+   "timestamp": "2026-12-10T15:47:23Z",
+   "jobs": 6,
+   "coreJobs": 144,
+   "summary": {
+    "pass": 272,
+    "fail": 0,
+    "total": 272,
+    "acts": 777,
+    "articles": 20859,
+    "norms": 116215,
+    "links": 4392,
+    "normRefs": 20318,
+    "wallSeconds": 1703
+   },
+   "first": "V000",
+   "last": "V271",
+   "shardSecondsTotal": 10086,
+   "slowest": {
+    "shard": "V108",
+    "seconds": 251
+   },
+   "axiomSets": [
+    "propext,Classical.choice,Quot.sound"
+   ]
+  },
+  "normKinds": {
+   "duty": 49220,
+   "prohibition": 5529,
+   "effect": 14507,
+   "permission": 7760,
+   "exemption": 1968,
+   "penalty": 1984,
+   "right": 4336,
+   "other": 452,
+   "definition": 7244,
+   "procedure": 3285,
+   "power": 17591,
+   "purpose": 1419,
+   "appropriation": 296,
+   "establishment": 624
+  },
+  "articleDispositions": {
+   "read": 20199,
+   "noNorm": 660
+  }
+ },
+ "reglugerdir": {
+  "namespace": "IsLaw.Generated.Regulations",
+  "buildLog": {
+   "file": "results/build-log-regs.txt",
+   "timestamp": "2026-12-10T16:15:46Z",
+   "jobs": 8,
+   "coreJobs": 170,
+   "summary": {
+    "pass": 513,
+    "fail": 0,
+    "total": 513,
+    "acts": 3303,
+    "articles": 36429,
+    "norms": 176067,
+    "links": 9435,
+    "normRefs": 28323,
+    "wallSeconds": 1950
+   },
+   "first": "RV000",
+   "last": "RV512",
+   "shardSecondsTotal": 15417,
+   "slowest": {
+    "shard": "RV180",
+    "seconds": 149
+   },
+   "axiomSets": [
+    "propext,Classical.choice,Quot.sound"
+   ]
+  },
+  "normKinds": {
+   "duty": 88534,
+   "effect": 29640,
+   "prohibition": 7082,
+   "other": 5597,
+   "definition": 13277,
+   "exemption": 2736,
+   "power": 13804,
+   "right": 3304,
+   "procedure": 2722,
+   "permission": 5352,
+   "establishment": 1076,
+   "penalty": 1047,
+   "purpose": 1799,
+   "appropriation": 97
+  },
+  "articleDispositions": {
+   "read": 36408,
+   "noNorm": 21
+  }
+ },
+ "grunnsafn": {
+  "akvaedi": 75527,
+  "sannreyndarTilvisanir": 2236,
+  "villuvottord": 177,
+  "villuvottordEftirTegund": {
+   "refToRepealedAct": 140,
+   "refToRepealedProvision": 3,
+   "danglingArticle": 1,
+   "heimildMissingTarget": 30,
+   "duplicateDesignation": 3
+  }
+ },
+ "villuskra": {
+  "xlaw": 10,
+  "intl": 11,
+  "ir": 177,
+  "rlaw": 1859,
+  "rreg": 615,
+  "rint": 37
+ },
+ "villuskraMedVottordi": 236,
+ "samraemisathuganir": [
+  {
+   "athugun": "build-log.txt: summa sneiða (gerðir) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "777 / 777"
+  },
+  {
+   "athugun": "build-log.txt: summa sneiða (greinar) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "20859 / 20859"
+  },
+  {
+   "athugun": "build-log.txt: summa sneiða (reglur) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "116215 / 116215"
+  },
+  {
+   "athugun": "build-log.txt: summa sneiða (tengsl) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "4392 / 4392"
+  },
+  {
+   "athugun": "build-log.txt: summa sneiða (tilvísanir) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "20318 / 20318"
+  },
+  {
+   "athugun": "build-log.txt: fjöldi sneiðalína jafngildir fjölda sneiða í samantekt",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "build-log.txt: allar sneiðar standast",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "build-log.txt: frumsendur innan hvítlista",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "build-log-regs.txt: summa sneiða (gerðir) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "3303 / 3303"
+  },
+  {
+   "athugun": "build-log-regs.txt: summa sneiða (greinar) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "36429 / 36429"
+  },
+  {
+   "athugun": "build-log-regs.txt: summa sneiða (reglur) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "176067 / 176067"
+  },
+  {
+   "athugun": "build-log-regs.txt: summa sneiða (tengsl) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "9435 / 9435"
+  },
+  {
+   "athugun": "build-log-regs.txt: summa sneiða (tilvísanir) jafngildir samantekt",
+   "stenst": true,
+   "nanar": "28323 / 28323"
+  },
+  {
+   "athugun": "build-log-regs.txt: fjöldi sneiðalína jafngildir fjölda sneiða í samantekt",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "build-log-regs.txt: allar sneiðar standast",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "build-log-regs.txt: frumsendur innan hvítlista",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "faults.jsonl línur = provedFaultsTotal",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tegundir í faults.jsonl = provedFaultsByKind",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "cross_law_faults.csv línur = candidateCrossLawArticleFaults",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "internal_faults.csv línur = candidateInternalFaults",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "lagaskrá: lifandi + brottfallin = lagasafnActs",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "lög: fjöldi Lean-hlutaskráa = total_shards",
+   "stenst": true,
+   "nanar": "272 / 272"
+  },
+  {
+   "athugun": "lög: summa tegunda reglna í Lean = norms",
+   "stenst": true,
+   "nanar": "116215 / 116215"
+  },
+  {
+   "athugun": "lög: summa ráðstafana greina í Lean = articles",
+   "stenst": true,
+   "nanar": "20859 / 20859"
+  },
+  {
+   "athugun": "reglugerðir: fjöldi Lean-hlutaskráa = total_shards",
+   "stenst": true,
+   "nanar": "513 / 513"
+  },
+  {
+   "athugun": "reglugerðir: summa tegunda reglna í Lean = norms",
+   "stenst": true,
+   "nanar": "176067 / 176067"
+  },
+  {
+   "athugun": "reglugerðir: summa ráðstafana greina í Lean = articles",
+   "stenst": true,
+   "nanar": "36429 / 36429"
+  },
+  {
+   "athugun": "defined_terms.json = internal_summary.definedTerms",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2003_0090_G49_2002_0161_G84B",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2003_0090_G48_1990_0038_G5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2006_0116_G15B_2004_0081_G9",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2013_0017_G20_2002_0161_G17",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_1996_0151_G5_2006_0116_G7M2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_1996_0151_G6_2006_0116_G7M2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_1998_0066_G11_2020_0100_G11M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2013_0061_G48_1998_0007_G11M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2018_0084_G2_2020_0100_G7M7",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: xlaw_2022_0014_G55_2020_0100_G9M3",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1940_0019_G73_G47",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1940_0019_G266_G47",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1967_0058_G31_G27",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1967_0058_G36_G27",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1967_0058_G37_G28",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1993_0097_G51_G50",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1993_0097_G51_G81",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_2005_0033_G21_G16",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_2007_0108_G133_G25",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_1985_0034_G100_G169M2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: int_2003_0048_G19_G23M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_1989_0563_G6_1988_0050_G47M3",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_1993_0593_G4_2005_0044_G44M3",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_1997_0490_G4_1996_0090_G38M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2003_0834_G82_2002_0161_G104M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2004_0237_G3_1991_0040_G1M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2004_0530_G7_2002_0161_G84M2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2004_0554_G3_1991_0040_G1M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2005_0156_G1_2002_0161_G84M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2005_0339_G34_2002_0097_G7M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2005_0339_G34_2002_0097_G13M8",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2008_0323_G2_2007_0091_G4M2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2008_1100_G1_2007_0041_G8M8",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2009_0894_G2_2008_0121_G3M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2009_0894_G6_2008_0121_G6M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2009_0945_G17_2007_0100_G63M6",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2012_1250_G2_2002_0161_G84M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2012_1250_G3_2002_0161_G84M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2012_1250_G4_2002_0161_G84M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2012_1250_G6_2002_0161_G84M10",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2014_0165_G30_2002_0161_G84M3",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2014_1185_G6_2008_0112_G24M2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2015_1270_G2_2002_0161_G84M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2015_1270_G3_2002_0161_G84M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2015_1270_G5_2002_0161_G84M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2015_1270_G9_2002_0161_G84AM7",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2016_0226_G6_2007_0041_G8M7",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2016_0895_G9_2019_0077_G68M6",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2016_1250_G1_2007_0100_G48M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2016_1250_G2_2007_0100_G48M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2016_1250_G3_2007_0100_G48M8",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2017_0117_G5_2016_0075_G17M5",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2017_1051_G14_1980_0046_G65AM4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2020_0400_G8_2019_0098_G16M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2021_0376_G4_2002_0161_G109FM2",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2021_0750_G3_2002_0161_G86M8",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2021_0750_G16_2002_0161_G83M3",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2022_0690_G18_2016_0080_G18M4",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorðslykill einkvæmur: rlaw_2026_0870_G19_1996_0151_G14M3",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: missing_target_paragraph",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: missing_target_article",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: repealed_target_article",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorð um tilvísanir milli laga tengd línum í cross_law_faults.csv",
+   "stenst": true,
+   "nanar": "10 / 10"
+  },
+  {
+   "athugun": "staða þýdd: repealed_target",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: missing_article",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: missing_paragraph",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorð um tilvísanir innan laga tengd línum í internal_faults.csv",
+   "stenst": true,
+   "nanar": "11 / 11"
+  },
+  {
+   "athugun": "staða þýdd: refToRepealedAct",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: refToRepealedProvision",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: danglingArticle",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: heimildMissingTarget",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: duplicateDesignation",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "öll auðkenni í faults.jsonl finnast í IsLaw/Generated/Faults",
+   "stenst": true,
+   "nanar": "0"
+  },
+  {
+   "athugun": "staða þýdd: repealed_target_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: repealed_enabling_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: reissued_target_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: reissued_enabling_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "vottorð um tilvísanir reglugerða til málsgreina laga tengd línum í reg_law_faults.csv",
+   "stenst": true,
+   "nanar": "38 / 38"
+  },
+  {
+   "athugun": "sérhver lína um málsgrein sem ekki er til (lög sem mark) hefur vottorð",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða reglugerðar þekkt: REPEALED",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða reglugerðar þekkt: SUPERSEDED",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða þýdd: duplicate_article",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "real_bills_lint.json inniheldur 158. þing, 17. og 46. mál",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: tekjuskatt_missing_84b_holds",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Norms/Pilot.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Generated/Norms/Pilot.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Norms/Pilot.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: f_cross_90_2003_G49_161_2002_G84B",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Tests/CrossLawValidation.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "lína fundin í results/cross_law_faults.csv: 84b",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/cross_law_faults.csv",
+   "stenst": true,
+   "nanar": "results/cross_law_faults.csv"
+  },
+  {
+   "athugun": "lína fundin í results/faults.jsonl: e13ae2210753",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/faults.jsonl",
+   "stenst": true,
+   "nanar": "results/faults.jsonl"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: penal_code_G47_universally_absent",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Tests/InternalFaultCerts.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: proved_penal_G47_missing",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "lína fundin í results/internal_faults.csv: G73",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/internal_faults.csv",
+   "stenst": true,
+   "nanar": "results/internal_faults.csv"
+  },
+  {
+   "athugun": "lína fundin í results/internal_faults.csv: G266",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: proved_jarðalög_G9_repealed",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "lína fundin í results/cross_law_faults.csv: 15b",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: proved_fjarmala_G17_repealed",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "lína fundin í results/cross_law_faults.csv: 20",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "lína fundin í results/faults.jsonl: 5d720d06894e",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: fisheries_1990_G5_universally_absent",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: f_cross_90_2003_G48_38_1990_G5",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "lína fundin í results/cross_law_faults.csv: 48",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: f_orkulog_31_27",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: f_orkulog_36_27",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: f_orkulog_37_28",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: internal_fault_certs_ok",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "lína fundin í results/internal_faults.csv: G31",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "lína fundin í results/internal_faults.csv: G37",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: proved_fjarsala_G16_repealed",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "lína fundin í results/internal_faults.csv: G21",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: proved_yfirtokur_G25_missing",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/InternalFaultCerts.lean"
+  },
+  {
+   "athugun": "lína fundin í results/internal_faults.csv: G133",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: reg970_dup_17gr_holds",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Norms/Pilot.lean"
+  },
+  {
+   "athugun": "lína fundin í results/faults.jsonl: 36d1976025ab",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: faults_all_ok",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Faults/F00.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Generated/Faults/F00.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Faults/F00.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: bill158_17_catches_forgotten_heimild_shift",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Tests/RealAlthingiBillLint.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: bill158_17_fixed_passes",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: results/real_bills_lint.json",
+   "stenst": true,
+   "nanar": "results/real_bills_lint.json"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: bill158_46_catches_ambiguous_58gr",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: bill158_46_leaves_81gr_stale",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "Lean-yfirlýsing fundin: bill158_46_fixed_passes",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: 84b",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: hgl47",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: jardalog9",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: rafeyrir17",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: fisk38",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: orkulog",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: fjarsala16",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: yfirtokur25",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: rg970",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: heimild",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: frv17",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tilvitnun spjalds finnst í Lean-skrá: frv46",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: docs/FORMFAERSLA.md",
+   "stenst": true,
+   "nanar": "docs/FORMFAERSLA.md"
+  },
+  {
+   "athugun": "mest tilvitnuðu lög eru stjórnsýslulög nr. 37/1993 (texti á vefnum)",
+   "stenst": true,
+   "nanar": "37/1993"
+  },
+  {
+   "athugun": "cross_law_fault_certs og CSV samræmast (vottorð ≤ línur)",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "kóðabrot á vefnum er orðrétt í Lean-skrá: loc_frag",
+   "stenst": true,
+   "nanar": "IsLaw/Logic/AdminProcedure.lean"
+  },
+  {
+   "athugun": "kóðabrot á vefnum er orðrétt í Lean-skrá: kind_frag",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "kóðabrot á vefnum er orðrétt í Lean-skrá: thm_frag",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "kóðabrot á vefnum er orðrétt í Lean-skrá: tac_frag",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: provisions",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Laws/S07.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Generated/Laws/S07.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Laws/S07.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: loc",
+   "stenst": true,
+   "nanar": "IsLaw/Logic/AdminProcedure.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Logic/AdminProcedure.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Logic/AdminProcedure.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: norm",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: IsLaw/Generated/Statutes/V055.lean",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: fault",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: fault_thm",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "yfirlýsing í skráðu úttaki er til: cross_law_fault_certs_ok",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/CrossLawValidation.lean"
+  },
+  {
+   "athugun": "yfirlýsing í skráðu úttaki er til: tekjuskatt_missing_84b_holds",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Norms/Pilot.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: bill",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "yfirlýsing í skráðu úttaki er til: bill158_17_asIntroduced",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "yfirlýsing í skráðu úttaki er til: mannvirki158aWorld",
+   "stenst": true,
+   "nanar": "IsLaw/Tests/RealAlthingiBillLint.lean"
+  },
+  {
+   "athugun": "kóðabútur á vefnum er orðréttur í Lean-skrá: shard",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "yfirlýsing í skráðu úttaki er til: shard_all_ok",
+   "stenst": true,
+   "nanar": "IsLaw/Generated/Statutes/V055.lean"
+  },
+  {
+   "athugun": "tengd skrá er til: results/build-log.txt",
+   "stenst": true,
+   "nanar": "results/build-log.txt"
+  },
+  {
+   "athugun": "tengd skrá er til: results/build-log-regs.txt",
+   "stenst": true,
+   "nanar": "results/build-log-regs.txt"
+  },
+  {
+   "athugun": "tengd skrá er til: tools/audit.sh",
+   "stenst": true,
+   "nanar": "tools/audit.sh"
+  },
+  {
+   "athugun": "tengd skrá er til: results/reg_law_faults.csv",
+   "stenst": true,
+   "nanar": "results/reg_law_faults.csv"
+  },
+  {
+   "athugun": "tengd skrá er til: results/reg_reg_faults.csv",
+   "stenst": true,
+   "nanar": "results/reg_reg_faults.csv"
+  },
+  {
+   "athugun": "tengd skrá er til: results/regs_internal_faults.csv",
+   "stenst": true,
+   "nanar": "results/regs_internal_faults.csv"
+  },
+  {
+   "athugun": "summa stöðu tilvísana milli laga jafngildir totalCrossEdgesEvaluated",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/cross_law_graph_summary.json",
+   "stenst": true,
+   "nanar": "results/cross_law_graph_summary.json"
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: ok",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: repealed_target_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: sleppt (samhengi brottfalls)",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: missing_target_paragraph",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: missing_target_article",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: repealed_target_article",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/defined_terms.json",
+   "stenst": true,
+   "nanar": "results/defined_terms.json"
+  },
+  {
+   "athugun": "reg_law_faults.csv línur = distinctFaultsByStatus",
+   "stenst": true,
+   "nanar": "1859 / 1859"
+  },
+  {
+   "athugun": "reg_reg_faults.csv línur = distinctFaultsByStatus",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "regs_internal_faults.csv línur = samtala yfirlits",
+   "stenst": true,
+   "nanar": "37 / 37"
+  },
+  {
+   "athugun": "summa stöðu reglugerð→lög = totalEvaluated",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "summa stöðu reglugerð→reglugerð = totalEvaluated",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/reg_graph_summary.json",
+   "stenst": true,
+   "nanar": "results/reg_graph_summary.json"
+  },
+  {
+   "athugun": "tengd skrá er til: results/regs_internal_summary.json",
+   "stenst": true,
+   "nanar": "results/regs_internal_summary.json"
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: repealed_enabling_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: sleppt (sögulegt samhengi)",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: reissued_target_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: reissued_enabling_act",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: repealed_target_reg",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "staða í yfirliti þýdd: unknown_status_reg",
+   "stenst": true,
+   "nanar": ""
+  },
+  {
+   "athugun": "tengd skrá er til: results/",
+   "stenst": true,
+   "nanar": "results/"
+  }
+ ]
+}

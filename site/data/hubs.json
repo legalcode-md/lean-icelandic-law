@@ -1,0 +1,323 @@
+{
+ "logSemFlestLogVisaTil": [
+  {
+   "code": "IS.A.1993.0037",
+   "numberYear": "37/1993",
+   "title": "Stjórnsýslulög",
+   "citedByDistinctActs": 206
+  },
+  {
+   "code": "IS.A.1940.0019",
+   "numberYear": "19/1940",
+   "title": "Almenn hegningarlög",
+   "citedByDistinctActs": 205
+  },
+  {
+   "code": "IS.A.2001.0038",
+   "numberYear": "38/2001",
+   "title": "Lög um vexti og verðtryggingu",
+   "citedByDistinctActs": 130
+  },
+  {
+   "code": "IS.A.2018.0090",
+   "numberYear": "90/2018",
+   "title": "Lög um persónuvernd og vinnslu persónuupplýsinga",
+   "citedByDistinctActs": 92
+  },
+  {
+   "code": "IS.A.2003.0090",
+   "numberYear": "90/2003",
+   "title": "Lög um tekjuskatt",
+   "citedByDistinctActs": 78
+  },
+  {
+   "code": "IS.A.2008.0088",
+   "numberYear": "88/2008",
+   "title": "Lög um meðferð sakamála",
+   "citedByDistinctActs": 64
+  },
+  {
+   "code": "IS.A.2006.0003",
+   "numberYear": "3/2006",
+   "title": "Lög um ársreikninga",
+   "citedByDistinctActs": 59
+  },
+  {
+   "code": "IS.A.1991.0021",
+   "numberYear": "21/1991",
+   "title": "Lög um gjaldþrotaskipti o.fl.",
+   "citedByDistinctActs": 54
+  },
+  {
+   "code": "IS.A.1993.0002",
+   "numberYear": "2/1993",
+   "title": "Lög um Evrópska efnahagssvæðið",
+   "citedByDistinctActs": 54
+  },
+  {
+   "code": "IS.A.1995.0002",
+   "numberYear": "2/1995",
+   "title": "Lög um hlutafélög",
+   "citedByDistinctActs": 49
+  },
+  {
+   "code": "IS.A.2002.0161",
+   "numberYear": "161/2002",
+   "title": "Lög um fjármálafyrirtæki",
+   "citedByDistinctActs": 49
+  },
+  {
+   "code": "IS.A.1998.0087",
+   "numberYear": "87/1998",
+   "title": "Lög um opinbert eftirlit með fjármálastarfsemi",
+   "citedByDistinctActs": 44
+  },
+  {
+   "code": "IS.A.1996.0070",
+   "numberYear": "70/1996",
+   "title": "Lög um réttindi og skyldur starfsmanna ríkisins",
+   "citedByDistinctActs": 41
+  },
+  {
+   "code": "IS.A.2012.0140",
+   "numberYear": "140/2012",
+   "title": "Upplýsingalög",
+   "citedByDistinctActs": 40
+  },
+  {
+   "code": "IS.A.1987.0045",
+   "numberYear": "45/1987",
+   "title": "Lög um staðgreiðslu opinberra gjalda",
+   "citedByDistinctActs": 37
+  },
+  {
+   "code": "IS.A.1991.0091",
+   "numberYear": "91/1991",
+   "title": "Lög um meðferð einkamála",
+   "citedByDistinctActs": 33
+  },
+  {
+   "code": "IS.A.2021.0115",
+   "numberYear": "115/2021",
+   "title": "Lög um markaði fyrir fjármálagerninga",
+   "citedByDistinctActs": 27
+  },
+  {
+   "code": "IS.A.1994.0138",
+   "numberYear": "138/1994",
+   "title": "Lög um einkahlutafélög",
+   "citedByDistinctActs": 27
+  },
+  {
+   "code": "IS.A.2007.0100",
+   "numberYear": "100/2007",
+   "title": "Lög um almannatryggingar",
+   "citedByDistinctActs": 27
+  },
+  {
+   "code": "IS.A.2005.0088",
+   "numberYear": "88/2005",
+   "title": "Tollalög",
+   "citedByDistinctActs": 26
+  }
+ ],
+ "logSemFlestarReglugerdirVisaTil": [
+  {
+   "code": "IS.A.1993.0037",
+   "numberYear": "37/1993",
+   "title": "Stjórnsýslulög",
+   "citedByDistinctActiveRegs": 325
+  },
+  {
+   "code": "IS.A.1995.0093",
+   "numberYear": "93/1995",
+   "title": "Lög um matvæli",
+   "citedByDistinctActiveRegs": 307
+  },
+  {
+   "code": "IS.A.2003.0090",
+   "numberYear": "90/2003",
+   "title": "Lög um tekjuskatt",
+   "citedByDistinctActiveRegs": 148
+  },
+  {
+   "code": "IS.A.2006.0003",
+   "numberYear": "3/2006",
+   "title": "Lög um ársreikninga",
+   "citedByDistinctActiveRegs": 136
+  },
+  {
+   "code": "IS.A.1991.0040",
+   "numberYear": "40/1991",
+   "title": "Lög um félagsþjónustu sveitarfélaga",
+   "citedByDistinctActiveRegs": 123
+  },
+  {
+   "code": "IS.A.1993.0025",
+   "numberYear": "25/1993",
+   "title": "Lög um dýrasjúkdóma og varnir gegn þeim",
+   "citedByDistinctActiveRegs": 117
+  },
+  {
+   "code": "IS.A.1940.0019",
+   "numberYear": "19/1940",
+   "title": "Almenn hegningarlög",
+   "citedByDistinctActiveRegs": 115
+  },
+  {
+   "code": "IS.A.2008.0085",
+   "numberYear": "85/2008",
+   "title": "Lög um opinbera háskóla",
+   "citedByDistinctActiveRegs": 113
+  },
+  {
+   "code": "IS.A.2005.0088",
+   "numberYear": "88/2005",
+   "title": "Tollalög",
+   "citedByDistinctActiveRegs": 112
+  },
+  {
+   "code": "IS.A.1993.0002",
+   "numberYear": "2/1993",
+   "title": "Lög um Evrópska efnahagssvæðið",
+   "citedByDistinctActiveRegs": 108
+  },
+  {
+   "code": "IS.A.2002.0161",
+   "numberYear": "161/2002",
+   "title": "Lög um fjármálafyrirtæki",
+   "citedByDistinctActiveRegs": 102
+  },
+  {
+   "code": "IS.A.1998.0007",
+   "numberYear": "7/1998",
+   "title": "Lög um hollustuhætti og mengunarvarnir",
+   "citedByDistinctActiveRegs": 96
+  },
+  {
+   "code": "IS.A.2005.0044",
+   "numberYear": "44/2005",
+   "title": "Samkeppnislög",
+   "citedByDistinctActiveRegs": 80
+  },
+  {
+   "code": "IS.A.1980.0046",
+   "numberYear": "46/1980",
+   "title": "Lög um aðbúnað, hollustuhætti og öryggi á vinnustöðum",
+   "citedByDistinctActiveRegs": 79
+  },
+  {
+   "code": "IS.A.1994.0022",
+   "numberYear": "22/1994",
+   "title": "Lög um eftirlit með fóðri, áburði og sáðvöru",
+   "citedByDistinctActiveRegs": 77
+  },
+  {
+   "code": "IS.A.2018.0090",
+   "numberYear": "90/2018",
+   "title": "Lög um persónuvernd og vinnslu persónuupplýsinga",
+   "citedByDistinctActiveRegs": 76
+  },
+  {
+   "code": "IS.A.2008.0088",
+   "numberYear": "88/2008",
+   "title": "Lög um meðferð sakamála",
+   "citedByDistinctActiveRegs": 65
+  },
+  {
+   "code": "IS.A.1987.0045",
+   "numberYear": "45/1987",
+   "title": "Lög um staðgreiðslu opinberra gjalda",
+   "citedByDistinctActiveRegs": 62
+  },
+  {
+   "code": "IS.A.2007.0040",
+   "numberYear": "40/2007",
+   "title": "Lög um heilbrigðisþjónustu",
+   "citedByDistinctActiveRegs": 62
+  },
+  {
+   "code": "IS.A.1991.0088",
+   "numberYear": "88/1991",
+   "title": "Lög um aukatekjur ríkissjóðs",
+   "citedByDistinctActiveRegs": 61
+  }
+ ],
+ "reglugerdirSemFlestarReglugerdirVisaTil": [
+  {
+   "reg": "569/2009",
+   "title": "REGLUR fyrir Háskóla Íslands.",
+   "citedByDistinctActiveRegs": 29
+  },
+  {
+   "reg": "591/1987",
+   "title": "Reglugerð um laun, greiðslur og hlunnindi utan staðgreiðslu",
+   "citedByDistinctActiveRegs": 24
+  },
+  {
+   "reg": "442/2012",
+   "title": "Reglugerð um gildistöku reglugerða Evrópusambandsins um almannatryggingar.",
+   "citedByDistinctActiveRegs": 17
+  },
+  {
+   "reg": "443/2012",
+   "title": "Reglugerð um gildistöku reglugerða Evrópusambandsins um almannatryggingar (réttindi úr lífeyrissjóðum og til barnabóta (I)).",
+   "citedByDistinctActiveRegs": 16
+  },
+  {
+   "reg": "642/2018",
+   "title": "Reglugerð um styrkveitingar ráðherra.",
+   "citedByDistinctActiveRegs": 15
+  },
+  {
+   "reg": "1035/2018",
+   "title": "Reglugerð um biðlista, forgangsröðun og úrræði á biðtíma eftir þjónustu.",
+   "citedByDistinctActiveRegs": 12
+  },
+  {
+   "reg": "50/1993",
+   "title": "Reglugerð um bókhald og tekjuskráningu virðisaukaskattsskyldra aðila.",
+   "citedByDistinctActiveRegs": 11
+  },
+  {
+   "reg": "415/2014",
+   "title": "Reglugerð um flokkun, merkingu og umbúðir efna og efnablandna.",
+   "citedByDistinctActiveRegs": 10
+  },
+  {
+   "reg": "566/2013",
+   "title": "Reglugerð um markaðseftirlit, faggildingu o.fl.",
+   "citedByDistinctActiveRegs": 10
+  },
+  {
+   "reg": "119/2009",
+   "title": "Reglugerð um framkvæmd alþjóðlegra þvingunaraðgerða.",
+   "citedByDistinctActiveRegs": 9
+  },
+  {
+   "reg": "1133/2013",
+   "title": "Reglugerð um eftirlitsstaði erlendra skipa vegna veiða og siglinga í íslenskri fiskveiðilögsögu.",
+   "citedByDistinctActiveRegs": 8
+  },
+  {
+   "reg": "370/2016",
+   "title": "Reglugerð um húsnæðisúrræði fyrir fatlað fólk.",
+   "citedByDistinctActiveRegs": 8
+  },
+  {
+   "reg": "694/2022",
+   "title": "REGLUR fyrir Háskólann á Akureyri.",
+   "citedByDistinctActiveRegs": 8
+  },
+  {
+   "reg": "1250/2019",
+   "title": "Reglugerð um varnir gegn því að dýrasjúkdómar og sýktar afurðir berist til landsins.",
+   "citedByDistinctActiveRegs": 7
+  },
+  {
+   "reg": "1042/2003",
+   "title": "REGLUR um inntöku nýnema í læknisfræðiskor og sjúkraþjálfunarskor í læknadeild Háskóla Íslands.",
+   "citedByDistinctActiveRegs": 6
+  }
+ ]
+}

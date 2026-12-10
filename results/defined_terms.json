@@ -1,0 +1,808 @@
+{
+  "actsWithDefinitionsArticles": 161,
+  "totalDefinedTerms": 2455,
+  "usedElsewhereInAct": 2233,
+  "unusedDefinitionCandidates": 222,
+  "unusedSample": [
+    {
+      "act": "IS.A.1994.0072",
+      "numberYear": "72/1994",
+      "title": "Lög um merkingar og upplýsingaskyldu varðandi vörur sem tengjast orkunotkun",
+      "defArticle": "G2A",
+      "term": "Fjarsala",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.1994.0072",
+      "numberYear": "72/1994",
+      "title": "Lög um merkingar og upplýsingaskyldu varðandi vörur sem tengjast orkunotkun",
+      "defArticle": "G2A",
+      "term": "Kerfi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.1994.0072",
+      "numberYear": "72/1994",
+      "title": "Lög um merkingar og upplýsingaskyldu varðandi vörur sem tengjast orkunotkun",
+      "defArticle": "G2A",
+      "term": "Tegundarauðkenni",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.1994.0072",
+      "numberYear": "72/1994",
+      "title": "Lög um merkingar og upplýsingaskyldu varðandi vörur sem tengjast orkunotkun",
+      "defArticle": "G2A",
+      "term": "Vöruflokkur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2000.0075",
+      "numberYear": "75/2000",
+      "title": "Lög um brunavarnir",
+      "defArticle": "G3",
+      "term": "Mengunartjón",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2002.0097",
+      "numberYear": "97/2002",
+      "title": "Lög um atvinnuréttindi útlendinga",
+      "defArticle": "G3",
+      "term": "Nánustu aðstandendur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2002.0162",
+      "numberYear": "162/2002",
+      "title": "Lög um úrvinnslugjald",
+      "defArticle": "G2",
+      "term": "Rafhlöðupakki",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0041",
+      "numberYear": "41/2003",
+      "title": "Lög um vaktstöð siglinga",
+      "defArticle": "G3",
+      "term": "Hafnarsvæði",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0055",
+      "numberYear": "55/2003",
+      "title": "Lög um meðhöndlun úrgangs",
+      "defArticle": "G3",
+      "term": "Dreifingaraðili",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0055",
+      "numberYear": "55/2003",
+      "title": "Lög um meðhöndlun úrgangs",
+      "defArticle": "G3",
+      "term": "Fylling",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0055",
+      "numberYear": "55/2003",
+      "title": "Lög um meðhöndlun úrgangs",
+      "defArticle": "G3",
+      "term": "Matarúrgangur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0055",
+      "numberYear": "55/2003",
+      "title": "Lög um meðhöndlun úrgangs",
+      "defArticle": "G3",
+      "term": "Matvæli",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0055",
+      "numberYear": "55/2003",
+      "title": "Lög um meðhöndlun úrgangs",
+      "defArticle": "G3",
+      "term": "Rafhlöðupakki",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0065",
+      "numberYear": "65/2003",
+      "title": "Raforkulög",
+      "defArticle": "G3",
+      "term": "Heildsöluorkuafurð",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0065",
+      "numberYear": "65/2003",
+      "title": "Raforkulög",
+      "defArticle": "G3",
+      "term": "Heildsöluorkumarkaður",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0065",
+      "numberYear": "65/2003",
+      "title": "Raforkulög",
+      "defArticle": "G3",
+      "term": "Neyðarstjórnun",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2003.0065",
+      "numberYear": "65/2003",
+      "title": "Raforkulög",
+      "defArticle": "G3",
+      "term": "Viðskiptafyrirmæli",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0033",
+      "numberYear": "33/2004",
+      "title": "Lög um varnir gegn mengun hafs og stranda",
+      "defArticle": "G3",
+      "term": "Lýsi og grútur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0033",
+      "numberYear": "33/2004",
+      "title": "Lög um varnir gegn mengun hafs og stranda",
+      "defArticle": "G3",
+      "term": "Mengunarlögsaga Íslands",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0033",
+      "numberYear": "33/2004",
+      "title": "Lög um varnir gegn mengun hafs og stranda",
+      "defArticle": "G3",
+      "term": "Netlög",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0033",
+      "numberYear": "33/2004",
+      "title": "Lög um varnir gegn mengun hafs og stranda",
+      "defArticle": "G3",
+      "term": "Olía",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0033",
+      "numberYear": "33/2004",
+      "title": "Lög um varnir gegn mengun hafs og stranda",
+      "defArticle": "G3",
+      "term": "Óvinnsluhæfur rekstrarúrgangur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0033",
+      "numberYear": "33/2004",
+      "title": "Lög um varnir gegn mengun hafs og stranda",
+      "defArticle": "G3",
+      "term": "Rekstrarúrgangur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0050",
+      "numberYear": "50/2004",
+      "title": "Lög um siglingavernd",
+      "defArticle": "G3",
+      "term": "Tilnefnt stjórnvald",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2004.0050",
+      "numberYear": "50/2004",
+      "title": "Lög um siglingavernd",
+      "defArticle": "G3",
+      "term": "Hafnaraðstaða",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2005.0046",
+      "numberYear": "46/2005",
+      "title": "Lög um fjárhagslegar tryggingarráðstafanir",
+      "defArticle": "G2",
+      "term": "Neytandi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2005.0046",
+      "numberYear": "46/2005",
+      "title": "Lög um fjárhagslegar tryggingarráðstafanir",
+      "defArticle": "G2",
+      "term": "Örfyrirtæki",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0024",
+      "numberYear": "24/2006",
+      "title": "Lög um faggildingu o.fl.",
+      "defArticle": "G2",
+      "term": "Fullgilding",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0024",
+      "numberYear": "24/2006",
+      "title": "Lög um faggildingu o.fl.",
+      "defArticle": "G2",
+      "term": "Sannprófun",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Alifiskur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Eldisdýr",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Fiskeldi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Fiskeldisstöð",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Fiskræktarslepping",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Geldstofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Göngusilungur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Hafbeitarstofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Hafbeitarstöð",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Kynbætur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Lagardýr",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Laxastofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Netlög",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Sjór",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Straumvatn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Stöðuvatn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Vatnadýr",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Vatnasilungur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0058",
+      "numberYear": "58/2006",
+      "title": "Lög um fiskrækt",
+      "defArticle": "G3",
+      "term": "Örmerkingar",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Alifiskur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Eldisdýr",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Fiskstofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Geldstofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Göngusilungur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Laxastofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Sjávarfiskur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Sjór",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Straumvatn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Stöðuvatn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Vatnadýr",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Vatnasilungur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0060",
+      "numberYear": "60/2006",
+      "title": "Lög um varnir gegn fisksjúkdómum",
+      "defArticle": "G3",
+      "term": "Villtur fiskstofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Áll",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Bakki",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Ferskvatnsvistkerfi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Fiskeldi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Geldstofn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Háflæði",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Lögn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Merkivatn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Ós í á",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Ós í sjó",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Rennsli",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Sjór",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Vatnadýr",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Vatnsfall",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Vatnsleg",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Vatnsnýting",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Vatnsvirki",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Veiðihlutur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Veiðimagn",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0061",
+      "numberYear": "61/2006",
+      "title": "Lög um lax- og silungsveiði",
+      "defArticle": "G3",
+      "term": "Örmerkingar",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0091",
+      "numberYear": "91/2006",
+      "title": "Lög um mælingar, mæligrunna og vigtarmenn",
+      "defArticle": "G3",
+      "term": "Gerðarviðurkenning",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0091",
+      "numberYear": "91/2006",
+      "title": "Lög um mælingar, mæligrunna og vigtarmenn",
+      "defArticle": "G3",
+      "term": "Kvörðunarvottorð",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0091",
+      "numberYear": "91/2006",
+      "title": "Lög um mælingar, mæligrunna og vigtarmenn",
+      "defArticle": "G3",
+      "term": "Rekjanleiki",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0091",
+      "numberYear": "91/2006",
+      "title": "Lög um mælingar, mæligrunna og vigtarmenn",
+      "defArticle": "G3",
+      "term": "Skoðun",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2006.0162",
+      "numberYear": "162/2006",
+      "title": "Lög um starfsemi stjórnmálasamtaka",
+      "defArticle": "G2",
+      "term": "Tengdir aðilar",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0040",
+      "numberYear": "40/2007",
+      "title": "Lög um heilbrigðisþjónustu",
+      "defArticle": "G4",
+      "term": "Fjarsamráð",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0040",
+      "numberYear": "40/2007",
+      "title": "Lög um heilbrigðisþjónustu",
+      "defArticle": "G4",
+      "term": "Fjarvöktun",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0040",
+      "numberYear": "40/2007",
+      "title": "Lög um heilbrigðisþjónustu",
+      "defArticle": "G4",
+      "term": "Myndsamtal",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0040",
+      "numberYear": "40/2007",
+      "title": "Lög um heilbrigðisþjónustu",
+      "defArticle": "G4",
+      "term": "Netspjall og hjálparsími",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0040",
+      "numberYear": "40/2007",
+      "title": "Lög um heilbrigðisþjónustu",
+      "defArticle": "G4",
+      "term": "Velferðartækni",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0040",
+      "numberYear": "40/2007",
+      "title": "Lög um heilbrigðisþjónustu",
+      "defArticle": "G4",
+      "term": "Heilbrigðisstarfsmaður",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0080",
+      "numberYear": "80/2007",
+      "title": "Vegalög",
+      "defArticle": "G3",
+      "term": "Vegtengigjald",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2007.0108",
+      "numberYear": "108/2007",
+      "title": "Lög um yfirtökur",
+      "defArticle": "G2",
+      "term": "Rekstraraðili markaðar",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2008.0030",
+      "numberYear": "30/2008",
+      "title": "Lög um upprunaábyrgð á raforku sem framleidd er með endurnýjanlegum orkugjöfum o.fl.",
+      "defArticle": "G2",
+      "term": "Lífmassi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2008.0071",
+      "numberYear": "71/2008",
+      "title": "Lög um fiskeldi",
+      "defArticle": "G3",
+      "term": "Alifiskur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2008.0071",
+      "numberYear": "71/2008",
+      "title": "Lög um fiskeldi",
+      "defArticle": "G3",
+      "term": "Fiskræktarslepping",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2008.0071",
+      "numberYear": "71/2008",
+      "title": "Lög um fiskeldi",
+      "defArticle": "G3",
+      "term": "Göngusilungur",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2008.0071",
+      "numberYear": "71/2008",
+      "title": "Lög um fiskeldi",
+      "defArticle": "G3",
+      "term": "Heilsárseldi",
+      "usedElsewhereInAct": false
+    },
+    {
+      "act": "IS.A.2008.0071",
+      "numberYear": "71/2008",
+      "title": "Lög um fiskeldi",
+      "defArticle": "G3",
+      "term": "Sjór",
+      "usedElsewhereInAct": false
+    }
+  ]
+}

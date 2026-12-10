@@ -1,0 +1,26 @@
+{
+  "manifest": {
+    "releaseId": "IS-Lagasafn-158a-2026-10-01",
+    "editionTag": "158a",
+    "cutoffDate": "2026-10-01",
+    "lagasafnActs": 1724,
+    "lagasafnLive": 953,
+    "lagasafnRepealed": 771,
+    "activeRegsIncluded": 292
+  },
+  "totalProvisionsModeled": 75527,
+  "verifiedLiveRefs": 2236,
+  "provedFaultsTotal": 177,
+  "provedFaultsByKind": {
+    "refToRepealedAct": 140,
+    "refToRepealedProvision": 3,
+    "danglingArticle": 1,
+    "heimildMissingTarget": 30,
+    "duplicateDesignation": 3
+  },
+  "provedFaultsByFamily": {
+    "reference": 174,
+    "authority": 30,
+    "numbering": 3
+  }
+}

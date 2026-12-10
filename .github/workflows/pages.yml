@@ -1,0 +1,52 @@
+name: Niðurstöðuvefur
+
+# Birtir kyrrstæða niðurstöðuvefinn í site/ óbreyttan á GitHub Pages.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Undirbúa vefinn
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Sækja vefinn
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            site
+
+      - name: Stilla GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Hlaða upp vefnum
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: Birta á GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Birta
+        id: deployment
+        uses: actions/deploy-pages@v4

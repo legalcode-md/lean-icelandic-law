@@ -1,0 +1,31 @@
+{
+  "liveActsScanned": 953,
+  "actsWithInternalRefs": 573,
+  "totalInternalRefs": 9034,
+  "internalByKind": {
+    "grein án laganúmers": 4727,
+    "málsgrein og grein": 4085,
+    "tilvísun til „þessara laga“": 220,
+    "tengill innan laga": 2
+  },
+  "internalByStatus": {
+    "ok": 9023,
+    "önnur lög, óleyst": 2584,
+    "erlend gerð, óleyst": 1156,
+    "missing_article": 6,
+    "repealed_target": 3,
+    "missing_paragraph": 2
+  },
+  "candidateInternalFaults": 11,
+  "faultsByStatus": {
+    "missing_article": 6,
+    "repealed_target": 3,
+    "missing_paragraph": 2
+  },
+  "definedTerms": {
+    "actsWithDefinitionsArticles": 161,
+    "totalDefinedTerms": 2455,
+    "usedElsewhereInAct": 2233,
+    "unusedDefinitionCandidates": 222
+  }
+}

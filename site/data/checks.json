@@ -1,0 +1,34 @@
+[
+ {
+  "heiti": "Grunnsafn",
+  "skipun": "lake build",
+  "athugar": "Þýðir sjálfgefna markmiðið IsLaw: kjarnaskilgreiningar og sannanir, lagasafnsvísinn, tilvísanir, villuvottorð, einingar, frumvarpsgreini, prófanir og heildaryfirlit.",
+  "nidurstada": "Byggt án villu (144 verk), skráð 10. desember 2026 kl. 15:47 (UTC)",
+  "skra": "results/build-log.txt",
+  "stada": "pass"
+ },
+ {
+  "heiti": "Bannorð og frumsendur",
+  "skipun": "bash tools/audit.sh",
+  "athugar": "Leitar að sorry, admit, native_decide, eigin frumsendum (axiom), implemented_by og @[extern] í öllum .lean-skrám og keyrir #print axioms á vottorðasetningum grunnsafnsins (lagasafnsvísi, tilvísana- og villuhlutum, einingum, prófunum og heildaryfirliti) gegn hvítlistanum.",
+  "nidurstada": "Engin skráð niðurstaða í results/; skriftan skilar STENST eða FELLUR við keyrslu.",
+  "skra": "tools/audit.sh",
+  "stada": "local"
+ },
+ {
+  "heiti": "Lagahlutar",
+  "skipun": "bash tools/build-shards.sh 6",
+  "athugar": "Athugar hvern hluta V000–V271 sérstaklega: shard_all_ok (þekja fullkomin, allar tilvísanir og endapunktar tengsla gildir, tilvitnanir ekki tómar), talningarsetningar og #print axioms innan hvítlista.",
+  "nidurstada": "272/272 hlutar standast; 1.703 s með 6 samhliða verkum, skráð 10. desember 2026 kl. 15:47 (UTC)",
+  "skra": "results/build-log.txt",
+  "stada": "pass"
+ },
+ {
+  "heiti": "Reglugerðahlutar",
+  "skipun": "bash tools/build-reg-shards.sh 8",
+  "athugar": "Byggir grunnsafnið og einingarnar í IsLaw.Generated.Regs.Corpus (170 verk) og athugar síðan hvern hluta RV000–RV512 á sama hátt.",
+  "nidurstada": "513/513 hlutar standast; 1.950 s með 8 samhliða verkum, skráð 10. desember 2026 kl. 16:15 (UTC)",
+  "skra": "results/build-log-regs.txt",
+  "stada": "pass"
+ }
+]

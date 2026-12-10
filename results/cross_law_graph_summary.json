@@ -1,0 +1,155 @@
+{
+  "liveActsParsed": 953,
+  "totalCrossEdgesEvaluated": 6499,
+  "bySourceKind": {
+    "heiti laga": 3213,
+    "tengill": 1899,
+    "heiti laga og grein": 600,
+    "númeruð tilvísun": 434,
+    "lagastoð reglugerðar": 213,
+    "laganúmer": 126,
+    "textatilvísun": 14
+  },
+  "byStatus": {
+    "ok": 6337,
+    "repealed_target_act": 130,
+    "sleppt (samhengi brottfalls)": 22,
+    "missing_target_paragraph": 6,
+    "missing_target_article": 2,
+    "repealed_target_article": 2
+  },
+  "verifiedOkLawToLawEdges": 6124,
+  "verifiedOkLawToLawArticlePinned": 2105,
+  "verifiedOkRegHeimildEdges": 213,
+  "distinctActsConnectedInGraph": 617,
+  "distinctActsCitingConstitution33_1944": 15,
+  "mutualTwoActCycles": 257,
+  "candidateCrossLawArticleFaults": 10,
+  "crossLawFaultsByStatus": {
+    "missing_target_paragraph": 6,
+    "missing_target_article": 2,
+    "repealed_target_article": 2
+  },
+  "top20MostCitedStatuteHubs": [
+    {
+      "code": "IS.A.1993.0037",
+      "numberYear": "37/1993",
+      "title": "Stjórnsýslulög",
+      "citedByDistinctActs": 206
+    },
+    {
+      "code": "IS.A.1940.0019",
+      "numberYear": "19/1940",
+      "title": "Almenn hegningarlög",
+      "citedByDistinctActs": 205
+    },
+    {
+      "code": "IS.A.2001.0038",
+      "numberYear": "38/2001",
+      "title": "Lög um vexti og verðtryggingu",
+      "citedByDistinctActs": 130
+    },
+    {
+      "code": "IS.A.2018.0090",
+      "numberYear": "90/2018",
+      "title": "Lög um persónuvernd og vinnslu persónuupplýsinga",
+      "citedByDistinctActs": 92
+    },
+    {
+      "code": "IS.A.2003.0090",
+      "numberYear": "90/2003",
+      "title": "Lög um tekjuskatt",
+      "citedByDistinctActs": 78
+    },
+    {
+      "code": "IS.A.2008.0088",
+      "numberYear": "88/2008",
+      "title": "Lög um meðferð sakamála",
+      "citedByDistinctActs": 64
+    },
+    {
+      "code": "IS.A.2006.0003",
+      "numberYear": "3/2006",
+      "title": "Lög um ársreikninga",
+      "citedByDistinctActs": 59
+    },
+    {
+      "code": "IS.A.1991.0021",
+      "numberYear": "21/1991",
+      "title": "Lög um gjaldþrotaskipti o.fl.",
+      "citedByDistinctActs": 54
+    },
+    {
+      "code": "IS.A.1993.0002",
+      "numberYear": "2/1993",
+      "title": "Lög um Evrópska efnahagssvæðið",
+      "citedByDistinctActs": 54
+    },
+    {
+      "code": "IS.A.1995.0002",
+      "numberYear": "2/1995",
+      "title": "Lög um hlutafélög",
+      "citedByDistinctActs": 49
+    },
+    {
+      "code": "IS.A.2002.0161",
+      "numberYear": "161/2002",
+      "title": "Lög um fjármálafyrirtæki",
+      "citedByDistinctActs": 49
+    },
+    {
+      "code": "IS.A.1998.0087",
+      "numberYear": "87/1998",
+      "title": "Lög um opinbert eftirlit með fjármálastarfsemi",
+      "citedByDistinctActs": 44
+    },
+    {
+      "code": "IS.A.1996.0070",
+      "numberYear": "70/1996",
+      "title": "Lög um réttindi og skyldur starfsmanna ríkisins",
+      "citedByDistinctActs": 41
+    },
+    {
+      "code": "IS.A.2012.0140",
+      "numberYear": "140/2012",
+      "title": "Upplýsingalög",
+      "citedByDistinctActs": 40
+    },
+    {
+      "code": "IS.A.1987.0045",
+      "numberYear": "45/1987",
+      "title": "Lög um staðgreiðslu opinberra gjalda",
+      "citedByDistinctActs": 37
+    },
+    {
+      "code": "IS.A.1991.0091",
+      "numberYear": "91/1991",
+      "title": "Lög um meðferð einkamála",
+      "citedByDistinctActs": 33
+    },
+    {
+      "code": "IS.A.2021.0115",
+      "numberYear": "115/2021",
+      "title": "Lög um markaði fyrir fjármálagerninga",
+      "citedByDistinctActs": 27
+    },
+    {
+      "code": "IS.A.1994.0138",
+      "numberYear": "138/1994",
+      "title": "Lög um einkahlutafélög",
+      "citedByDistinctActs": 27
+    },
+    {
+      "code": "IS.A.2007.0100",
+      "numberYear": "100/2007",
+      "title": "Lög um almannatryggingar",
+      "citedByDistinctActs": 27
+    },
+    {
+      "code": "IS.A.2005.0088",
+      "numberYear": "88/2005",
+      "title": "Tollalög",
+      "citedByDistinctActs": 26
+    }
+  ]
+}

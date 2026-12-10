@@ -1,0 +1,125 @@
+name: Sannprófun
+
+# Bygging, úttekt og valdar sneiðar. Allt keyrir eingöngu á efni safnsins.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full_shards:
+        description: "Sannreyna allar sneiðar: 272 lagasneiðar og 513 reglugerðasneiðar (tekur nokkrar klukkustundir)"
+        type: boolean
+        default: false
+      shard_runner:
+        description: "Keyrsluvél fyrir fulla sannprófun sneiða (a.m.k. 32 GB vinnsluminni; stærsta sneiðin þarf um 17 GB)"
+        required: false
+        default: "ubuntu-latest-16-cores"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  LAW_SHARD_SAMPLE: "V000 V135 V271"
+  REG_SHARD_SAMPLE: "RV000 RV256 RV512"
+
+jobs:
+  verify:
+    name: Bygging, úttekt og valdar sneiðar
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Sækja safnið
+        uses: actions/checkout@v4
+
+      - name: Setja upp elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          rm elan-init.sh
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Sýna útgáfu Lean
+        run: |
+          cat lean-toolchain
+          lake --version
+
+      - name: Skyndiminni Lake
+        uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'IsLaw.lean', 'IsLaw/**/*.lean') }}
+          restore-keys: |
+            lake-${{ runner.os }}-
+
+      - name: Byggja sjálfgefið markmið (lake build)
+        run: lake build
+
+      - name: Úttekt (bannorð og hvítlisti frumsendna)
+        run: bash tools/audit.sh
+
+      - name: Valdar lagasneiðar
+        run: SHARD_SAMPLE="$LAW_SHARD_SAMPLE" bash tools/build-shards.sh 2
+
+      - name: Valdar reglugerðasneiðar
+        run: SHARD_SAMPLE="$REG_SHARD_SAMPLE" bash tools/build-reg-shards.sh 2
+
+      - name: Vista skrár valinna sneiða
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: valdar-sneidar
+          path: build/build-log*-sample.txt
+          if-no-files-found: ignore
+
+  full-shards:
+    name: Full sannprófun sneiða (${{ matrix.corpus }})
+    if: github.event_name == 'workflow_dispatch' && inputs.full_shards
+    runs-on: ${{ inputs.shard_runner }}
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - corpus: lög
+            slug: log
+            script: tools/build-shards.sh
+            log: build/build-log-full.txt
+          - corpus: reglugerðir
+            slug: reglugerdir
+            script: tools/build-reg-shards.sh
+            log: build/build-log-regs-full.txt
+    steps:
+      - name: Sækja safnið
+        uses: actions/checkout@v4
+
+      - name: Setja upp elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          rm elan-init.sh
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Skyndiminni Lake
+        uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json', 'IsLaw.lean', 'IsLaw/**/*.lean') }}
+          restore-keys: |
+            lake-${{ runner.os }}-
+
+      - name: Sannreyna allar sneiðar
+        run: LOG_FILE="${{ matrix.log }}" bash "${{ matrix.script }}" 3
+
+      - name: Vista skrá sannprófunar
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: full-sannprofun-${{ matrix.slug }}
+          path: ${{ matrix.log }}
+          if-no-files-found: ignore

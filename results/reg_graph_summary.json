@@ -1,0 +1,246 @@
+{
+  "substantiveBaseRegsScanned": 3311,
+  "regToLaw": {
+    "totalEvaluated": 18562,
+    "byStatus": {
+      "ok": 16321,
+      "repealed_target_act": 1282,
+      "repealed_enabling_act": 396,
+      "sleppt (sögulegt samhengi)": 318,
+      "reissued_target_act": 37,
+      "missing_target_article": 112,
+      "reissued_enabling_act": 14,
+      "missing_target_paragraph": 39,
+      "repealed_target_article": 43
+    },
+    "verifiedDistinctEdges": 15205,
+    "verifiedHeimildEdges": 3096,
+    "verifiedArticlePinned": 8799,
+    "distinctRegsLinkingToLiveLaw": 2847,
+    "distinctLiveLawsCitedByRegs": 474,
+    "distinctFaultsByStatus": {
+      "repealed_target_act": 1228,
+      "repealed_enabling_act": 396,
+      "reissued_target_act": 36,
+      "missing_target_article": 104,
+      "reissued_enabling_act": 14,
+      "missing_target_paragraph": 38,
+      "repealed_target_article": 43
+    },
+    "top20EnablingAndCitedStatutes": [
+      {
+        "code": "IS.A.1993.0037",
+        "numberYear": "37/1993",
+        "title": "Stjórnsýslulög",
+        "citedByDistinctActiveRegs": 325
+      },
+      {
+        "code": "IS.A.1995.0093",
+        "numberYear": "93/1995",
+        "title": "Lög um matvæli",
+        "citedByDistinctActiveRegs": 307
+      },
+      {
+        "code": "IS.A.2003.0090",
+        "numberYear": "90/2003",
+        "title": "Lög um tekjuskatt",
+        "citedByDistinctActiveRegs": 148
+      },
+      {
+        "code": "IS.A.2006.0003",
+        "numberYear": "3/2006",
+        "title": "Lög um ársreikninga",
+        "citedByDistinctActiveRegs": 136
+      },
+      {
+        "code": "IS.A.1991.0040",
+        "numberYear": "40/1991",
+        "title": "Lög um félagsþjónustu sveitarfélaga",
+        "citedByDistinctActiveRegs": 123
+      },
+      {
+        "code": "IS.A.1993.0025",
+        "numberYear": "25/1993",
+        "title": "Lög um dýrasjúkdóma og varnir gegn þeim",
+        "citedByDistinctActiveRegs": 117
+      },
+      {
+        "code": "IS.A.1940.0019",
+        "numberYear": "19/1940",
+        "title": "Almenn hegningarlög",
+        "citedByDistinctActiveRegs": 115
+      },
+      {
+        "code": "IS.A.2008.0085",
+        "numberYear": "85/2008",
+        "title": "Lög um opinbera háskóla",
+        "citedByDistinctActiveRegs": 113
+      },
+      {
+        "code": "IS.A.2005.0088",
+        "numberYear": "88/2005",
+        "title": "Tollalög",
+        "citedByDistinctActiveRegs": 112
+      },
+      {
+        "code": "IS.A.1993.0002",
+        "numberYear": "2/1993",
+        "title": "Lög um Evrópska efnahagssvæðið",
+        "citedByDistinctActiveRegs": 108
+      },
+      {
+        "code": "IS.A.2002.0161",
+        "numberYear": "161/2002",
+        "title": "Lög um fjármálafyrirtæki",
+        "citedByDistinctActiveRegs": 102
+      },
+      {
+        "code": "IS.A.1998.0007",
+        "numberYear": "7/1998",
+        "title": "Lög um hollustuhætti og mengunarvarnir",
+        "citedByDistinctActiveRegs": 96
+      },
+      {
+        "code": "IS.A.2005.0044",
+        "numberYear": "44/2005",
+        "title": "Samkeppnislög",
+        "citedByDistinctActiveRegs": 80
+      },
+      {
+        "code": "IS.A.1980.0046",
+        "numberYear": "46/1980",
+        "title": "Lög um aðbúnað, hollustuhætti og öryggi á vinnustöðum",
+        "citedByDistinctActiveRegs": 79
+      },
+      {
+        "code": "IS.A.1994.0022",
+        "numberYear": "22/1994",
+        "title": "Lög um eftirlit með fóðri, áburði og sáðvöru",
+        "citedByDistinctActiveRegs": 77
+      },
+      {
+        "code": "IS.A.2018.0090",
+        "numberYear": "90/2018",
+        "title": "Lög um persónuvernd og vinnslu persónuupplýsinga",
+        "citedByDistinctActiveRegs": 76
+      },
+      {
+        "code": "IS.A.2008.0088",
+        "numberYear": "88/2008",
+        "title": "Lög um meðferð sakamála",
+        "citedByDistinctActiveRegs": 65
+      },
+      {
+        "code": "IS.A.1987.0045",
+        "numberYear": "45/1987",
+        "title": "Lög um staðgreiðslu opinberra gjalda",
+        "citedByDistinctActiveRegs": 62
+      },
+      {
+        "code": "IS.A.2007.0040",
+        "numberYear": "40/2007",
+        "title": "Lög um heilbrigðisþjónustu",
+        "citedByDistinctActiveRegs": 62
+      },
+      {
+        "code": "IS.A.1991.0088",
+        "numberYear": "88/1991",
+        "title": "Lög um aukatekjur ríkissjóðs",
+        "citedByDistinctActiveRegs": 61
+      }
+    ]
+  },
+  "regToReg": {
+    "totalEvaluated": 3142,
+    "byStatus": {
+      "repealed_target_reg": 647,
+      "ok": 1225,
+      "sleppt (sögulegt samhengi)": 1259,
+      "unknown_status_reg": 11
+    },
+    "verifiedDistinctEdges": 1108,
+    "verifiedArticlePinned": 286,
+    "distinctRegsLinkingToLiveReg": 508,
+    "distinctLiveRegsCitedByRegs": 476,
+    "distinctFaultsByStatus": {
+      "repealed_target_reg": 615
+    },
+    "top15MostCitedRegulations": [
+      {
+        "reg": "569/2009",
+        "title": "REGLUR fyrir Háskóla Íslands.",
+        "citedByDistinctActiveRegs": 29
+      },
+      {
+        "reg": "591/1987",
+        "title": "Reglugerð um laun, greiðslur og hlunnindi utan staðgreiðslu",
+        "citedByDistinctActiveRegs": 24
+      },
+      {
+        "reg": "442/2012",
+        "title": "Reglugerð um gildistöku reglugerða Evrópusambandsins um almannatryggingar.",
+        "citedByDistinctActiveRegs": 17
+      },
+      {
+        "reg": "443/2012",
+        "title": "Reglugerð um gildistöku reglugerða Evrópusambandsins um almannatryggingar (réttindi úr lífeyrissjóðum og til barnabóta (I)).",
+        "citedByDistinctActiveRegs": 16
+      },
+      {
+        "reg": "642/2018",
+        "title": "Reglugerð um styrkveitingar ráðherra.",
+        "citedByDistinctActiveRegs": 15
+      },
+      {
+        "reg": "1035/2018",
+        "title": "Reglugerð um biðlista, forgangsröðun og úrræði á biðtíma eftir þjónustu.",
+        "citedByDistinctActiveRegs": 12
+      },
+      {
+        "reg": "50/1993",
+        "title": "Reglugerð um bókhald og tekjuskráningu virðisaukaskattsskyldra aðila.",
+        "citedByDistinctActiveRegs": 11
+      },
+      {
+        "reg": "415/2014",
+        "title": "Reglugerð um flokkun, merkingu og umbúðir efna og efnablandna.",
+        "citedByDistinctActiveRegs": 10
+      },
+      {
+        "reg": "566/2013",
+        "title": "Reglugerð um markaðseftirlit, faggildingu o.fl.",
+        "citedByDistinctActiveRegs": 10
+      },
+      {
+        "reg": "119/2009",
+        "title": "Reglugerð um framkvæmd alþjóðlegra þvingunaraðgerða.",
+        "citedByDistinctActiveRegs": 9
+      },
+      {
+        "reg": "1133/2013",
+        "title": "Reglugerð um eftirlitsstaði erlendra skipa vegna veiða og siglinga í íslenskri fiskveiðilögsögu.",
+        "citedByDistinctActiveRegs": 8
+      },
+      {
+        "reg": "370/2016",
+        "title": "Reglugerð um húsnæðisúrræði fyrir fatlað fólk.",
+        "citedByDistinctActiveRegs": 8
+      },
+      {
+        "reg": "694/2022",
+        "title": "REGLUR fyrir Háskólann á Akureyri.",
+        "citedByDistinctActiveRegs": 8
+      },
+      {
+        "reg": "1250/2019",
+        "title": "Reglugerð um varnir gegn því að dýrasjúkdómar og sýktar afurðir berist til landsins.",
+        "citedByDistinctActiveRegs": 7
+      },
+      {
+        "reg": "1042/2003",
+        "title": "REGLUR um inntöku nýnema í læknisfræðiskor og sjúkraþjálfunarskor í læknadeild Háskóla Íslands.",
+        "citedByDistinctActiveRegs": 6
+      }
+    ]
+  }
+}

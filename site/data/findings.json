@@ -1,0 +1,187 @@
+[
+ {
+  "id": "84b",
+  "title": "Lög um tekjuskatt vísa til 84. gr. b laga um fjármálafyrirtæki sem ekki er í safninu",
+  "laws": [
+   "lög nr. 90/2003, um tekjuskatt",
+   "lög nr. 161/2002, um fjármálafyrirtæki"
+  ],
+  "quote": "skv. 84. gr. b laga um fjármálafyrirtæki, nr. 161/2002",
+  "text": "Í 49. gr. laga nr. 90/2003 er vísað til 84. gr. b laga nr. 161/2002. Í Lagasafni 158a er engin grein merkt 84. gr. b í lögum nr. 161/2002.",
+  "shows": "Vottorðið sannar að ekkert ákvæði laga nr. 161/2002 í safninu beri auðkennið G84B.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Generated/Norms/Pilot.lean#L30",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/CrossLawValidation.lean#L46",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/cross_law_faults.csv?plain=1#L6",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/faults.jsonl?plain=1#L109"
+  ]
+ },
+ {
+  "id": "hgl47",
+  "title": "Almenn hegningarlög vísa til 47. gr. sem ekki er meðal ákvæða laganna",
+  "laws": [
+   "almenn hegningarlög nr. 19/1940"
+  ],
+  "quote": "viðurlög samkvæmt 47. gr.",
+  "text": "Í 73. gr. og 266. gr. almennra hegningarlaga nr. 19/1940 er vísað til 47. gr. laganna. Í Lagasafni 158a er 47. gr. ekki meðal ákvæða laganna; samkvæmt Lagasafni 158a voru 45.–48. gr. felldar brott með lögum nr. 48/1988.",
+  "shows": "Setningin penal_code_G47_universally_absent sannar að ekkert ákvæði laga nr. 19/1940 í safninu hafi auðkennið G47.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L168",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L155",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/internal_faults.csv?plain=1#L2",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/internal_faults.csv?plain=1#L3"
+  ]
+ },
+ {
+  "id": "jardalog9",
+  "title": "Lög um stjórn fiskveiða vísa til 9. gr. jarðalaga sem er felld brott",
+  "laws": [
+   "lög nr. 116/2006, um stjórn fiskveiða",
+   "jarðalög nr. 81/2004"
+  ],
+  "quote": "skv. 1. mgr. 9. gr. jarðalaga, nr. 81/2004",
+  "text": "Í 15. gr. b laga nr. 116/2006 er vísað til 1. mgr. 9. gr. jarðalaga nr. 81/2004. Í Lagasafni 158a er 9. gr. jarðalaga merkt felld brott.",
+  "shows": "Vottorðið sannar að ákvæðið G9 í lögum nr. 81/2004 sé merkt fellt brott í safninu.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/CrossLawValidation.lean#L105",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/cross_law_faults.csv?plain=1#L7"
+  ]
+ },
+ {
+  "id": "rafeyrir17",
+  "title": "Lög um útgáfu og meðferð rafeyris vísa til 17. gr. laga um fjármálafyrirtæki sem er felld brott",
+  "laws": [
+   "lög nr. 17/2013, um útgáfu og meðferð rafeyris",
+   "lög nr. 161/2002, um fjármálafyrirtæki"
+  ],
+  "quote": "ákvæði 17. gr. laga um fjármálafyrirtæki, nr. 161/2002",
+  "text": "Í 20. gr. laga nr. 17/2013 er vísað til 17. gr. laga nr. 161/2002. Í Lagasafni 158a er sú grein merkt felld brott.",
+  "shows": "Vottorðið sannar að ákvæðið G17 í lögum nr. 161/2002 sé merkt fellt brott í safninu.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/CrossLawValidation.lean#L109",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/cross_law_faults.csv?plain=1#L8",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/faults.jsonl?plain=1#L22"
+  ]
+ },
+ {
+  "id": "fisk38",
+  "title": "Lög um tekjuskatt vísa til 5. gr. laga nr. 38/1990",
+  "laws": [
+   "lög nr. 90/2003, um tekjuskatt",
+   "lög nr. 38/1990, um stjórn fiskveiða"
+  ],
+  "quote": "skv. 5. gr. laga nr. 38/1990",
+  "text": "Í 48. gr. laga nr. 90/2003 er vísað til 5. gr. laga nr. 38/1990. Í Lagasafni 158a hafa lög nr. 38/1990 ekkert ákvæði merkt 5. gr.; samkvæmt Lagasafni 158a voru þau endurútgefin sem lög nr. 116/2006, sbr. 4. gr. laga nr. 42/2006.",
+  "shows": "Setningin fisheries_1990_G5_universally_absent sannar að ekkert ákvæði laga nr. 38/1990 í safninu hafi auðkennið G5.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/CrossLawValidation.lean#L113",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/CrossLawValidation.lean#L57",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/cross_law_faults.csv?plain=1#L5"
+  ]
+ },
+ {
+  "id": "orkulog",
+  "title": "Orkulög vísa til 27. og 28. gr. sem ekki eru meðal ákvæða laganna",
+  "laws": [
+   "orkulög nr. 58/1967"
+  ],
+  "quote": "koma upp hitaveitu samkvæmt 27. gr.",
+  "text": "Í 31. gr. og 36. gr. orkulaga nr. 58/1967 er vísað til 27. gr. og í 37. gr. til 28. gr. laganna. Hvorug greinin er meðal ákvæða laganna í Lagasafni 158a.",
+  "shows": "Öll níu vottorð um tilvísanir innan laga standast athugun kjarnans (internal_fault_certs_ok), þar á meðal þessi þrjú.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L56",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L67",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L78",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L147",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/internal_faults.csv?plain=1#L4",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/internal_faults.csv?plain=1#L6"
+  ]
+ },
+ {
+  "id": "fjarsala16",
+  "title": "Lög um fjarsölu á fjármálaþjónustu vísa til 16. gr. sem er felld brott",
+  "laws": [
+   "lög nr. 33/2005, um fjarsölu á fjármálaþjónustu"
+  ],
+  "quote": "greiðslu með korti skv. 16. gr.",
+  "text": "Í 21. gr. laga nr. 33/2005, sem fjallar um viðurlög, er vísað til 16. gr. laganna. Í Lagasafni 158a er 16. gr. merkt felld brott.",
+  "shows": "Vottorðið sannar að ákvæðið G16 í lögum nr. 33/2005 sé merkt fellt brott í safninu.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L159",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/internal_faults.csv?plain=1#L11"
+  ]
+ },
+ {
+  "id": "yfirtokur25",
+  "title": "Lög um yfirtökur vísa til 25. gr. sem ekki er meðal ákvæða laganna",
+  "laws": [
+   "lög nr. 108/2007, um yfirtökur"
+  ],
+  "quote": "opinbera birtingu upplýsinga skv. 25. gr.",
+  "text": "Í 133. gr. laga nr. 108/2007 er vísað til birtingar upplýsinga skv. 25. gr. laganna. Í Lagasafni 158a er engin 25. gr. í lögunum.",
+  "shows": "Vottorðið sannar að ekkert ákvæði laga nr. 108/2007 í safninu beri auðkennið G25.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/InternalFaultCerts.lean#L163",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/internal_faults.csv?plain=1#L12"
+  ]
+ },
+ {
+  "id": "rg970",
+  "title": "Tvær greinar reglugerðar nr. 970/2021 eru merktar 17. gr.",
+  "laws": [
+   "reglugerð nr. 970/2021, um fjárfestingarheimildir verðbréfasjóða og upplýsingagjöf"
+  ],
+  "quote": "17. gr.",
+  "text": "Í Reglugerðasafni eru tvær mismunandi greinar reglugerðar nr. 970/2021 merktar „17. gr.“.",
+  "shows": "Vottorðið sannar að greinarmerkið „17. gr.“ komi a.m.k. tvisvar fyrir í reglugerðinni eins og hún er skráð í grunnsafninu.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Generated/Norms/Pilot.lean#L38",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/faults.jsonl?plain=1#L152"
+  ]
+ },
+ {
+  "id": "heimild",
+  "title": "30 tilvísanir í lagastoð í 13 reglugerðum vísa til brottfallinna laga",
+  "laws": [
+   "þar af 13 til laga nr. 99/2010 um ívilnanir vegna nýfjárfestinga á Íslandi"
+  ],
+  "quote": "samkvæmt lögum nr. 99/2010",
+  "text": "Í 13 reglugerðum grunnsafnsins er vísað í lagastoð til laga sem skráð eru brottfallin í Lagasafni 158a. Ekki hefur verið metið hvort ný lög, bráðabirgðaákvæði eða lagaskilaákvæði veiti reglugerðunum stoð.",
+  "shows": "Fyrir hverja tilvísun sannar kjarninn að lögin sem vísað er til séu merkt brottfallin í safninu (faults_all_ok í hverjum villuhluta).",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Generated/Faults/F00.lean#L87",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/faults.jsonl"
+  ]
+ },
+ {
+  "id": "frv17",
+  "title": "Frumvarp um mannvirki (158. löggjafarþing, 17. mál): tilvísun í reglugerðarheimild færist til",
+  "laws": [
+   "lög nr. 160/2010, um mannvirki"
+  ],
+  "quote": "Ráðherra birtir í reglugerð nánari tilgreiningu mannvirkja skv. 3. og 4. mgr.",
+  "text": "Frumvarpið, eins og það var lagt fram, skýtur nýrri 3. mgr. inn í 27. gr. laga nr. 160/2010 og uppfærir tilvísanir í 28. og 29. gr. og 6. tölul. ákvæðis til bráðabirgða, en ekki orðin „skv. 3. og 4. mgr.“ í 5. mgr. 27. gr. Eftir breytinguna vísa þau orð til annarra málsgreina en áður.",
+  "shows": "Á þeim hluta laganna og þeim breytingum frumvarpsins sem skráð eru í Lean-skránni sannar kjarninn að frumvarpsgreinirinn skilar tveimur athugasemdum af tegundinni heimildChangedReferent; með viðbótarbreytingu á 5. mgr. skilar hann engri athugasemd.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/RealAlthingiBillLint.lean#L131",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/RealAlthingiBillLint.lean#L137",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/real_bills_lint.json"
+  ]
+ },
+ {
+  "id": "frv46",
+  "title": "Frumvarp um tekjuskatt (158. löggjafarþing, 46. mál): tvíræð breyting og ósamræmi við 81. gr.",
+  "laws": [
+   "lög nr. 90/2003, um tekjuskatt"
+  ],
+  "quote": "Eignir barns, sem er innan 16 ára aldurs á tekjuárinu, sbr. 6. gr., teljast með eignum foreldra.",
+  "text": "Samkvæmt frumvarpinu kemur „18 ára“ í stað orðanna „16 ára“ í 6., 58. og 64. gr. laga nr. 90/2003. Orðin „16 ára“ koma tvisvar fyrir í 58. gr., og 81. gr., sem vísar til 6. gr., er ekki breytt.",
+  "shows": "Á þeim hluta laganna sem skráður er í Lean-skránni sannar kjarninn að greinirinn skilar athugasemdinni ambiguousQuote vegna 58. gr. og að eftir breytingarnar standi „18 ára“ í 6. gr. en „16 ára“ í 81. gr. Leiðrétt útgáfa skilar engri athugasemd.",
+  "heimildir": [
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/RealAlthingiBillLint.lean#L193",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/RealAlthingiBillLint.lean#L199",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/IsLaw/Tests/RealAlthingiBillLint.lean#L212",
+   "https://github.com/legalcode-md/lean-icelandic-law/blob/main/results/real_bills_lint.json"
+  ]
+ }
+]

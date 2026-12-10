@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Vinsamlegast vísið til formfærslunnar með eftirfarandi hætti."
+type: software
+title: "lean-icelandic-law: Gildandi íslensk lög og reglugerðir formfærð í Lean 4"
+abstract: >-
+  Formfærsla gildandi íslenskra laga (Lagasafn, útgáfa 158a, 1. október 2026)
+  og gildandi reglugerða í Lean 4 (eingöngu grunnsöfn Lean, án Mathlib). Safnið
+  nær til 1.724 laga í vísi Lagasafns, 777 laga með 20.859 greinum og 116.215
+  reglum og 3.303 reglugerða með 36.429 greinum og 176.067 reglum.
+  Lean-kjarninn sannreynir að hver staðsetning sé til í útgáfunni, að
+  endapunktar tengsla séu í gildi, að tilvísanir og tengsl leysist, að
+  talningar og þekja séu nákvæmar og að villuvottorð standist, með
+  hvítlista frumsendnanna propext, Classical.choice og Quot.sound. Kjarninn
+  sannar ekki lagalega merkingu ákvæða.
+authors:
+  - name: Legalcode
+repository-code: "https://github.com/legalcode-md/lean-icelandic-law"
+url: "https://lean-icelandic-law.vercel.app/"
+license: CC-BY-NC-4.0
+keywords:
+  - Lean 4
+  - formleg sannprófun
+  - íslenskur réttur
+  - Lagasafn
+  - reglugerðir
+  - lögfræðileg upplýsingatækni

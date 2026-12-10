@@ -1,0 +1,70 @@
+{
+  "leanModule": "IsLaw/Tests/RealAlthingiBillLint.lean",
+  "release": "Lagasafn 158a",
+  "scope": "Frumvarpsgreinirinn (IsLaw/Amend/Lint.lean, fallið lintBill) var keyrður á tvö frumvörp á 158. löggjafarþingi. Í Lean-skránni eru aðeins skráð þau ákvæði laganna úr Lagasafni 158a sem frumvörpin varða og þær breytingar frumvarpanna sem hér skipta máli. Kjarni Lean sannar hvað greinirinn skilar miðað við þau gögn; hann sannar ekki réttaráhrif frumvarpanna.",
+  "billCount": 2,
+  "billsWithFindings": 2,
+  "totalFindings": 3,
+  "bills": [
+    {
+      "session": 158,
+      "matterNumber": 17,
+      "citation": "158. löggjafarþing, 17. mál",
+      "title": "Frumvarp til laga um breytingu á lögum um mannvirki, nr. 160/2010 (byggingarstjórar)",
+      "targetAct": "IS.A.2010.0160",
+      "targetActCitation": "lög nr. 160/2010 um mannvirki",
+      "encodedProvisions": [
+        "1.–5. mgr. 27. gr.",
+        "28. gr.",
+        "29. gr."
+      ],
+      "asIntroduced": {
+        "theorem": "bill158_17_catches_forgotten_heimild_shift",
+        "findingsCount": 2,
+        "findingKinds": [
+          "heimildChangedReferent",
+          "heimildChangedReferent"
+        ],
+        "description": "Greinirinn skilar tveimur athugasemdum af tegundinni heimildChangedReferent. Samkvæmt þeim breytingum sem skráðar eru í Lean bætist ný 3. mgr. við 27. gr. og fyrri 3.–5. mgr. verða 4.–6. mgr., en tilvísuninni „skv. 3. og 4. mgr.“ í reglugerðarheimild 5. mgr. 27. gr. er ekki breytt. Andlög beggja tilvísananna í heimildarákvæðinu breytast því."
+      },
+      "corrected": {
+        "theorem": "bill158_17_fixed_passes",
+        "findingsCount": 0,
+        "description": "Sé bætt við breytingu á fyrri 5. mgr. 27. gr. þannig að þar standi „skv. 4. og 5. mgr.“ skilar greinirinn engum athugasemdum."
+      }
+    },
+    {
+      "session": 158,
+      "matterNumber": 46,
+      "citation": "158. löggjafarþing, 46. mál",
+      "title": "Frumvarp til laga um breytingu á lögum um tekjuskatt, nr. 90/2003 (hækkun skattleysisaldurs)",
+      "targetAct": "IS.A.2003.0090",
+      "targetActCitation": "lög nr. 90/2003 um tekjuskatt",
+      "encodedProvisions": [
+        "6. gr.",
+        "58. gr.",
+        "64. gr.",
+        "81. gr."
+      ],
+      "asIntroduced": {
+        "theorem": "bill158_46_catches_ambiguous_58gr",
+        "findingsCount": 1,
+        "findingKinds": [
+          "ambiguousQuote"
+        ],
+        "description": "Greinirinn skilar einni athugasemd af tegundinni ambiguousQuote: orðin „16 ára“ koma tvisvar fyrir í 58. gr., en fyrirmæli frumvarpsins um að „18 ára“ komi í þeirra stað tilgreina ekki „tvívegis“ eða „hvarvetna“."
+      },
+      "additionalTheorems": [
+        {
+          "theorem": "bill158_46_leaves_81gr_stale",
+          "description": "Þegar breytingum frumvarpsins hefur verið beitt koma orðin „18 ára“ einu sinni fyrir í 6. gr., en orðin „16 ára“ koma enn einu sinni fyrir í 81. gr., sem vísar til 6. gr. Þetta er sérstök setning; greinirinn skilar ekki athugasemd um 81. gr."
+        }
+      ],
+      "corrected": {
+        "theorem": "bill158_46_fixed_passes",
+        "findingsCount": 0,
+        "description": "Sé báðum tilvikum í 58. gr. breytt með ótvíræðum hætti og 81. gr. bætt við skilar greinirinn engum athugasemdum og orðin „16 ára“ koma hvergi fyrir í þeim ákvæðum sem skráð eru."
+      }
+    }
+  ]
+}

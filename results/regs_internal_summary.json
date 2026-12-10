@@ -1,0 +1,18 @@
+{
+  "substantiveBaseRegsScanned": 3311,
+  "totalIntraRegRefsEvaluated": 9927,
+  "intraRegRefStatus": {
+    "ok": 9903,
+    "missing_article": 9,
+    "missing_paragraph": 15
+  },
+  "distinctDuplicateArticleFaults": 15,
+  "duplicateArticleIdenticalTextSkipped": 0,
+  "distinctMissingArticleFaults": 7,
+  "distinctRepealedTargetFaults": 0,
+  "distinctMissingParagraphFaults": 15,
+  "numberingGapRegsDiagnostic": 79,
+  "definitionArticlesInventoried": 351,
+  "definedTermsInventoried": 3717,
+  "unusedDefinedTermsDiagnostic": 1316
+}

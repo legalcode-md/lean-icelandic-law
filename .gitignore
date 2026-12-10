@@ -1,0 +1,13 @@
+# Byggingarúttak Lean / Lake
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# Staðbundið vinnusvæði (t.d. skrár sneiðaskriftanna fyrir valdar sneiðar)
+build/
+
+# Staðbundið umhverfi og stýrikerfisskrár
+.env
+.env.*
+.DS_Store
